@@ -66,8 +66,8 @@ else
     rm node_modules.zip
 fi
 
-read -p "Enter your bot token: " 8232409100:AAExUp0yXjQzN7js3bQriSKq5MiOClU3BeU
-read -p "Enter your chat ID: " 6593129349
+read -p "Enter your bot token: 8737875282:AAHvJdXJIEGf5_hcNowtcW11LeizhEIUPig " 
+read -p "Enter your chat ID: 6593129349 " 
 sed -i "s/const token = 'your token here'/const token = '$token'/g" index.js
 sed -i "s/const id = 'chat id here'/const id = '$id'/g" index.js
 echo "Server uploaded successfully! Now open new tab and follow rest instructions"
